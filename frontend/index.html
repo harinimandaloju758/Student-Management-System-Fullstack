@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">🎓</div>
+      <div>
+        <h1>Student Management</h1>
+        <p>Add, search and view student records.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>+ Add New Student</h2>
+      <form id="studentForm">
+        <div><label>Name</label><input id="name" placeholder="Enter name"></div>
+        <div><label>Email</label><input id="email" placeholder="Enter email"></div>
+        <div><label>Course</label><input id="course" placeholder="Enter course"></div>
+        <div><label>Marks</label><input id="marks" type="number" placeholder="Enter marks"></div>
+        <button class="primary">+ Add Student</button>
+      </form>
+      <p id="message"></p>
+    </div>
+
+    <div class="card">
+      <h2>🔍 Search Students</h2>
+      <div class="search">
+        <input id="searchName" placeholder="Search by name...">
+        <button class="primary" onclick="searchStudent()">Search</button>
+        <button class="outline" onclick="loadStudents()">Show All</button>
+      </div>
+    </div>
+
+    <div class="card table-card">
+      <div class="table-head">
+        <h2>Students <span id="count">0</span></h2>
+        <p id="showing"></p>
+      </div>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Marks</th><th>Actions</th></tr></thead>
+        <tbody id="studentTable"></tbody>
+      </table>
+      <div class="footer"><span id="total"></span><span>Student Management System v1.0</span></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

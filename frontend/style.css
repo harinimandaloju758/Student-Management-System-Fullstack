@@ -1,0 +1,126 @@
+* { box-sizing: border-box; 
+    font-family: Arial, 
+    sans-serif;
+ }
+body { margin: 0;
+     background: linear-gradient(135deg,#eef2ff,#f8fafc);
+      color: #1e1b4b;
+     }
+.container { max-width: 1100px;
+     margin: 35px auto; 
+     padding: 0 20px;
+     }
+.header { display: flex;
+     gap: 18px; 
+     align-items: center; 
+     margin-bottom: 25px;
+     }
+.logo { background: #e0e7ff; 
+    font-size: 38px;
+     padding: 18px; 
+     border-radius: 16px;
+     }
+h1 { margin: 0; 
+    font-size: 38px; 
+}
+ .header p { color: #64748b;
+     margin: 6px 0; 
+    }
+.card { background: white; 
+    border-radius: 16px;
+     padding: 24px;
+      margin-bottom: 22px;
+       box-shadow: 0 8px 25px #0001; 
+    }
+h2 { margin-top: 0; 
+}
+form { display: grid; 
+    grid-template-columns: repeat(4,1fr);
+     gap: 16px;
+     }
+label { font-weight: bold;
+     display: block; 
+     margin-bottom: 8px;
+     }
+input { width: 100%; 
+    padding: 12px;
+     border: 1px solid #cbd5e1; 
+     border-radius: 9px; 
+    }
+button { padding: 12px 20px;
+     border-radius: 9px; 
+     cursor: pointer; 
+     font-weight: bold;
+     }
+.primary { background: #3730d8;
+     color: white;
+      border: none;
+     }
+.outline { background: white;
+     color: #3730d8; 
+     border: 1px solid #3730d8; 
+    }
+.search { display: flex;
+     gap: 14px; } 
+     .search input { flex: 1;
+     }
+#message { color: #dc2626;
+ }
+.table-card { padding: 0;
+     overflow: hidden;
+     }
+.table-head, .footer { display: flex; 
+    justify-content: space-between; 
+    padding: 20px 24px;
+ }
+#count { background: #4f46e5; 
+    color: white; 
+    padding: 2px 9px;
+     border-radius: 7px; 
+     font-size: 15px; 
+    }
+table { width: 100%;
+     border-collapse: collapse; 
+    }
+th { background: #3730d8; 
+    color: white; 
+    text-align: left; 
+    padding: 15px;
+ }
+td { padding: 14px 15px;
+     border-bottom: 1px solid #e2e8f0;
+     }
+.id { background: #e0e7ff;
+     padding: 7px 16px;
+     border-radius: 7px;
+     }
+.avatar { display: inline-flex; 
+    width: 38px; 
+    height: 38px;
+     border-radius: 50%;
+      background: #bfdbfe; 
+      align-items: center; 
+      justify-content: center;
+       font-weight: bold;
+        margin-right: 10px;
+     }
+.course { background: #e0e7ff;
+     padding: 7px 12px; 
+     border-radius: 8px; 
+    }
+.bar { width: 100px; 
+    height: 6px; 
+    background: #e2e8f0; 
+    border-radius: 5px; 
+    margin-top: 6px; }
+.bar div { height: 100%;
+     background: #22c55e;
+      border-radius: 5px; 
+    }
+.delete { background: none; 
+    border: none;
+     font-size: 18px; 
+    }
+.footer {
+      color: #64748b; 
+}
